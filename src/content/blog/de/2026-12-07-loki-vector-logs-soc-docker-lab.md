@@ -159,3 +159,4 @@ sum by (container) (count_over_time({source="docker"} |~ "(?i)(failed|invalid|de
 - **Microsoft Learn (WSL2):** [Offizielle Dokumentation zu Windows Subsystem for Linux](https://learn.microsoft.com/en-us/windows/wsl/)
 - **NIST CSF 2.0 (`DE.CM-06` / `DE.AE-02`):** Zentrale Erfassung und kontinuierliche Analyse von Ereignislogs.
 - **CIS Controls v8 (`8.2` / `8.9`):** Zentrale Audit-Log-Sammlung mit definierter Aufbewahrung.
+

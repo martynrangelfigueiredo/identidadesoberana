@@ -145,3 +145,4 @@ AuditLogs
 | **CIS Controls v8** | `5.4` / `6.8` (Dedicated Admin Accounts) | Strict separation between daily accounts and audited emergency access accounts. |
 | **ISO/IEC 27001:2022** | `A.8.2` (Privileged Access Rights) | Full ITSM and SIEM traceability for every emergency account activation. |
 | **LGPD / GDPR** | LGPD Art. 46 / GDPR Art. 32 | Protecting the highest administrative control plane against unauthorized access. |
+

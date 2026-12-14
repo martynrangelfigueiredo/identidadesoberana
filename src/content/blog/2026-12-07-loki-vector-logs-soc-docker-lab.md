@@ -159,3 +159,4 @@ sum by (container) (count_over_time({source="docker"} |~ "(?i)(failed|invalid|de
 - **Microsoft Learn (WSL2):** [Documentação oficial do Windows Subsystem for Linux](https://learn.microsoft.com/en-us/windows/wsl/)
 - **NIST CSF 2.0 (`DE.CM-06` / `DE.AE-02`):** Coleta centralizada e análise contínua de logs de eventos.
 - **CIS Controls v8 (`8.2` / `8.9`):** Coleta e centralização de logs de auditoria com retenção definida.
+

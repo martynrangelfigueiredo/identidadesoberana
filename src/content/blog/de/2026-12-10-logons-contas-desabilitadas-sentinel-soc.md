@@ -141,3 +141,4 @@ SigninLogs
 | **CIS Controls v8** | `5.3` (Kontodeaktivierung) / `8.5` (Detaillierte Logs) | Konsequenter JML-Offboarding-Prozess und `SigninLogs`-Auswertung. |
 | **ISO/IEC 27001:2022** | `A.5.18` (Zugriffsrechte), `A.8.16` (Aktivitätsüberwachung) | Auditierung von Zugriffsversuchen auf inaktive Identitäten. |
 | **DSGVO / LGPD** | Art. 32 DSGVO / Art. 46 LGPD | Schutz vor Kontoübernahmen durch geleakte Zugangsdaten. |
+

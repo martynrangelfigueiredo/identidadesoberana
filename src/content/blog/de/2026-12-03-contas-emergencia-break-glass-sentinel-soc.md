@@ -145,3 +145,4 @@ AuditLogs
 | **CIS Controls v8** | `5.4` / `6.8` (Trennung von Admin-Konten) | Strikte Trennung zwischen Tageskonten und auditierten Notfallkonten. |
 | **ISO/IEC 27001:2022** | `A.8.2` (Privilegierte Zugriffsrechte) | Nachvollziehbare Dokumentation jeder Notfallnutzung in ITSM und SIEM. |
 | **DSGVO / LGPD** | Art. 32 DSGVO / Art. 46 LGPD | Schutz der höchsten Administrationsebene vor unbefugtem Zugriff. |
+

@@ -145,3 +145,4 @@ AuditLogs
 | **CIS Controls v8** | `5.4` / `6.8` (Restrição de privilégios administrativos) | Separação entre contas diárias e contas de emergência auditadas. |
 | **ISO/IEC 27001:2022** | `A.8.2` (Direitos de acesso privilegiado) | Registro formal de uso emergencial com rastreabilidade em ITSM e SIEM. |
 | **LGPD** | Art. 46 (Medidas técnicas de segurança) | Proteção da camada administrativa máxima contra acesso não autorizado. |
+

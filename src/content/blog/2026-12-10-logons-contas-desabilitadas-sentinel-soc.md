@@ -141,3 +141,4 @@ SigninLogs
 | **CIS Controls v8** | `5.3` (Desativação de contas) / `8.5` (Logs detalhados) | Desligamento efetivo no ciclo JML e retenção de `SigninLogs`. |
 | **ISO/IEC 27001:2022** | `A.5.18` (Direitos de acesso), `A.8.16` (Monitoramento de atividades) | Auditoria de tentativas de acesso contra identidades inativas. |
 | **LGPD** | Art. 46 (Medidas técnicas de segurança) | Prevenção contra invasão por reutilização de credenciais vazadas. |
+

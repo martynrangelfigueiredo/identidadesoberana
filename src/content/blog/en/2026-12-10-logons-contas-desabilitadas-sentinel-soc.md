@@ -141,3 +141,4 @@ SigninLogs
 | **CIS Controls v8** | `5.3` (Disable Dormant Accounts) / `8.5` (Detailed Audit Logs) | Strict JML offboarding and `SigninLogs` retention. |
 | **ISO/IEC 27001:2022** | `A.5.18` (Access Rights), `A.8.16` (Monitoring Activities) | Auditing access attempts targeting inactive identities. |
 | **LGPD / GDPR** | LGPD Art. 46 / GDPR Art. 32 | Preventing account takeover from leaked credential reuse. |
+
